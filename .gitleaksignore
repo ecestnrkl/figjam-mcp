@@ -1,0 +1,17 @@
+# Synthetic credentials in redaction tests and fixtures (Sprint 41 audit, 2026-11-30).
+# They are fake on purpose; listing their gitleaks fingerprints here keeps a real hit visible.
+# Format: <commit>:<file>:<rule>:<line>. Add a fingerprint only after checking the value is fake.
+4ad015426b83ca160e3650965663cf081026f5dd:tests/redact.test.ts:private-key:23
+4ad015426b83ca160e3650965663cf081026f5dd:tests/redact.test.ts:private-key:23
+9b43b13ed57afa4f0758e9a21177ae92be698e9f:tests/llmClient.http.test.ts:generic-api-key:314
+a77093a43f63c158701bceea50078797c0f4bb53:tests/visionInterpreter.test.ts:generic-api-key:34
+b16ae97571f99aeb5d4893c2d0be8e9f4c1f5cd0:tests/fixtures/pre012Cache.json:generic-api-key:111
+b16ae97571f99aeb5d4893c2d0be8e9f4c1f5cd0:tests/fixtures/pre012Cache.json:generic-api-key:143
+b16ae97571f99aeb5d4893c2d0be8e9f4c1f5cd0:tests/fixtures/pre012Cache.json:generic-api-key:169
+b16ae97571f99aeb5d4893c2d0be8e9f4c1f5cd0:tests/fixtures/pre012Cache.json:generic-api-key:7
+b16ae97571f99aeb5d4893c2d0be8e9f4c1f5cd0:tests/fixtures/pre012Cache.json:generic-api-key:92
+b3a7ae99cb29fa9fd24aa251871050e2676b726e:tests/schemas.test.ts:generic-api-key:7
+e4a65d4e38d50d6ff43474fc36d4f0119e68f02f:scripts/package-smoke.mjs:generic-api-key:163
+e4a65d4e38d50d6ff43474fc36d4f0119e68f02f:tests/configSecrets.test.ts:generic-api-key:10
+e4a65d4e38d50d6ff43474fc36d4f0119e68f02f:tests/configSecrets.test.ts:generic-api-key:8
+e4a65d4e38d50d6ff43474fc36d4f0119e68f02f:tests/configSecrets.test.ts:generic-api-key:9
